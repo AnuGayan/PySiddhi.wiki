@@ -17,6 +17,7 @@ The following versions of Siddhi CEP is covered by this Python wrapper.
   - [For Siddhi 4.0](Quick-Demo-(PySiddhi4))
   - [For Siddhi 3.1](Quick-Demo-(PySiddhi3))
 * [Using Siddhi from Python](Using-Siddhi-from-Python)
+* [Using Siddhi Extensions](Using-Siddhi-Extensions)
 * [Debugging Siddhi Queries](Debugging-Siddhi-Queries-(Siddhi-4.0)) _(only applicable for Siddhi 4.0)_
 
 # Quick Demo
