@@ -1,7 +1,7 @@
 PySiddhi can be installed as a Python Library from Source Code. No binary releases are available as of now.
 
 # Prerequisites
-The current version is tested with Unix/Linux based operating systems. 
+The current version is tested with Microsoft Windows and Unix/Linux based operating systems. 
 
 The following dependencies should be installed prior to installation of library.
 - Python 2.7 or 3.x (Python 3.5+ recommended)
