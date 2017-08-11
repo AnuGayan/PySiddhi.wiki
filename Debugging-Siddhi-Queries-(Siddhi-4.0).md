@@ -36,4 +36,4 @@ inputHandler.send(["WSO2", 50.0, 60])
 inputHandler.send(["WSO2", 70.0, 40])
 ```
 
-For the complete code on above example and many other examples refer [Siddhi Debugger Tests](../blob/master/Tests/SiddhiCEP4Tests/TestDebugger.py).
+For the complete code on above example and many other examples refer [Siddhi Debugger Tests](../blob/master/Tests/PySiddhi4Tests/TestDebugger.py).
