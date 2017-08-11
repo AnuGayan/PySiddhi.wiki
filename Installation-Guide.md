@@ -5,10 +5,10 @@ The current version is tested with Microsoft Windows and Unix/Linux based operat
 
 The following dependencies should be installed prior to installation of library.
 - Python 2.7 or 3.x (Python 3.5+ recommended)
-- Cython (sudo apt-get install cython)
-- Python Developer Package (sudo apt-get install python-dev python3-dev)
-- Pyjnius (sudo pip install pyjnius)
-- Future (sudo pip install future)
+- Cython (`sudo apt-get install cython`)
+- Python Developer Package (`sudo apt-get install python-dev python3-dev`)
+- Pyjnius (`sudo pip install pyjnius`)
+- Future (`sudo pip install future`)
 - PIP Package Manager for Python (for installation)
 - Java 8.0 and Maven (maven is required for installation from source)
 - libboost for Python (`sudo apt-get install libboost-python-dev`)
