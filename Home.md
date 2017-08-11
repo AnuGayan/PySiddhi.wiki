@@ -54,9 +54,12 @@ Refer [Full Quick Demo](https://github.com/madhawav/SiddhiCEPPythonAPI/wiki/Quic
 PySiddhi can be installed as a Python Library from Source Code. No binary releases are available as of now.
 
 Refer [Installation Guide](Installation-Guide) for installation prerequisites and other details. Using the following PIP command, it is possible to directly install PySiddhi API from online GitHub Repository.
+## Installing PySiddhi4
 ```
 pip3 install git+https://github.com/madhawav/PySiddhi.git
 ```
-
-
+## Installing PySiddhi3
+```
+pip3 install git+https://github.com/madhawav/PySiddhi.git@3.x
+```
 
