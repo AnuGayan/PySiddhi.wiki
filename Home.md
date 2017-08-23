@@ -1,14 +1,16 @@
 Welcome to **PySiddhi** wiki.
 
-Siddhi is a *Query Language* and a *Library* developed by WSO2 Inc. for **Real-time Streaming Complex Events Processing**. Siddhi CEP Library is currently used in *WSO2 Data Analytics Server*, an Enterprise Grade Open Source Data Analytics Solution.
+Siddhi is a *Query Language* and a *Library* developed by WSO2 Inc. for **Real-time Complex Events Processing**. Siddhi CEP Library is currently used in *WSO2 Data Analytics Server*, an Enterprise Grade Open Source Data Analytics Solution.
 
-The Siddhi CEP Library is originally written in Java 8.0. PySiddhi a Python wrapper on Siddhi CEP Java Library.
+The Siddhi CEP Library is originally written in Java 8.0. PySiddhi is a Python wrapper on Siddhi CEP Java Library.
 
 The following versions of Siddhi CEP is covered by this Python wrapper.
-- Siddhi CEP 3.1.0 (Released Version)
-- Siddhi CEP 4.0-M7 (In Development Version)
+- Siddhi CEP 3.1.0 (Released Version) is wrapped by PySiddhi3.
+- Siddhi CEP 4.0.0-M51 (In Development Version) is wrapped by PySiddhi4.
 
-*Note: PySiddhi API is __work in progress__, as a project for Google Summer of Code 2017 Program.*
+PySiddhi4 includes a REST Client on WSO2 Data Analytics Server 4.0.0-M6.
+
+*Note: PySiddhi API is initiated by Google Summer of Code 2017 Program.*
 
 # Content
 * Introduction (this page)
@@ -16,8 +18,12 @@ The following versions of Siddhi CEP is covered by this Python wrapper.
 * Full Quick Demo
   - [For Siddhi 4.0](Quick-Demo-(PySiddhi4))
   - [For Siddhi 3.1](Quick-Demo-(PySiddhi3))
+  - [For WSO2 DAS 4.0](Quick-Demo-(DAS 4.0))
 * [Using Siddhi from Python](Using-Siddhi-from-Python)
 * [Using Siddhi Extensions](Using-Siddhi-Extensions)
+* WSO2 Data Analytics Server 4.0 REST Client
+  - [Siddhi App Management using Python Client](Siddhi-App-Management-WSO2-DAS-4.0)
+  - [Using Event Simulator](Event-Simulator-WSO2-DAS-4.0)
 * [Debugging Siddhi Queries](Debugging-Siddhi-Queries-(Siddhi-4.0)) _(only applicable for Siddhi 4.0)_
 
 # Quick Demo
