@@ -14,7 +14,11 @@ The following dependencies should be installed prior to installation of library.
 - libboost for Python (`sudo apt-get install libboost-python-dev`)
 - g++ and other development tools
   - `sudo apt-get install build-essential g++ autotools-dev libicu-dev build-essential libbz2-dev libboost-all-dev`
-
+- Requests (`sudo apt-get install requests` for PySiddhi4 only)
+- For use of WSO2 DAS 4.0 Client functionality, it is required to have WSO2 DAS 4.0 installed and running.
+    - Obtain WSO2 DAS 4.0-M6 binary distribution from https://github.com/wso2/product-das/releases/tag/v4.0.0-M6.
+    - Extract `wso2das-4.0.0-SNAPSHOT.zip` to a suitable location (say `DAS_HOME`).
+    - Navigate to `DAS_Home/bin/` and run `sh worker.sh`.
 # Installation
 This is the easiest method to install PySiddhi to quickly try-out its features. Alternatively, you may download the source code and install from local copy if you are looking forward to contribute to the code.
 
@@ -23,14 +27,14 @@ Before installation, make sure all the prerequisites (dependencies) are resolved
 ## Install PySiddhi4 from Online Code
 Using the following PIP command, PySiddhi4 can be directly installed from online code available in GitHub.
 ```
-pip3 install git+https://github.com/madhawav/PySiddhi.git
+pip install git+https://github.com/wso2/PySiddhi.git
 ```
 *Note: In case of permission errors, use `sudo`*
 
 ## Install PySiddhi3 from Online Code
 Using the following PIP command, PySiddhi3 can be directly installed from online code available in GitHub.
 ```
-pip3 install git+https://github.com/madhawav/PySiddhi.git@3.x
+pip install git+https://github.com/wso2/PySiddhi.git@3.x
 ```
 *Note: In case of permission errors, use `sudo`*
 
