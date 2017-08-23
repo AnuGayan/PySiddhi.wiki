@@ -47,7 +47,7 @@ print (status) # prints status of siddhi app (active)
 from PySiddhi4.das.DASClient import DASClient
 
 dasPythonClient = DASClient('http://localhost:9090') # host URL of DAS
-siddhiAppManagerClient = dasPythonClient.getSiddhiAppManagementClient()
+siddhiAppManagementClient = dasPythonClient.getSiddhiAppManagementClient()
 
 siddhiApp = "@App:name('TestSiddhiApp1') \n" \
                "define stream FooStream (symbol string, price float, volume long); \n" \
@@ -55,7 +55,7 @@ siddhiApp = "@App:name('TestSiddhiApp1') \n" \
                "define stream BarStream (symbol string, price float, volume long); \n" \
                "from FooStream select symbol, price, volume insert into BarStream; \n"
 
-if siddhiAppManagerClient.saveSiddhiApp(siddhiApp):
+if siddhiAppManagementClient.saveSiddhiApp(siddhiApp):
     print("Successfully saved!")
 ```
 # Update a saved Siddhi App
@@ -64,7 +64,7 @@ from PySiddhi4.das.DASClient import DASClient
 from PySiddhi4.das.SiddhiAppManagement.SiddhiAppManagementClient import UpdateAppStatusResponse
 
 dasPythonClient = DASClient('http://localhost:9090') # Host URL of DAS
-siddhiAppManagerClient = dasPythonClient.getSiddhiAppManagementClient()
+siddhiAppManagementClient = dasPythonClient.getSiddhiAppManagementClient()
 
 siddhiApp = "@App:name('TestSiddhiApp1') \n" \
                "define stream FooStream (symbol string, price float, volume long); \n" \
@@ -72,7 +72,7 @@ siddhiApp = "@App:name('TestSiddhiApp1') \n" \
                "define stream BarStream (symbol string, price float, volume long); \n" \
                "from FooStream select symbol, price, volume insert into BarStream; \n"
 
-result = siddhiAppManagerClient.updateSiddhiApp(siddhiApp)
+result = siddhiAppManagementClient.updateSiddhiApp(siddhiApp)
 if result.name == UpdateAppStatusResponse.savedNew.name:
     print("Saved new Siddhi App")
 elif result.name == UpdateAppStatusResponse.updated.name:
@@ -83,7 +83,7 @@ elif result.name == UpdateAppStatusResponse.updated.name:
 from PySiddhi4.das.DASClient import DASClient
 
 dasPythonClient = DASClient('http://localhost:9090') # host URL of DAS
-siddhiAppManagerClient = dasPythonClient.getSiddhiAppManagementClient()
+siddhiAppManagementClient = dasPythonClient.getSiddhiAppManagementClient()
 
-siddhiAppManagerClient.deleteSiddhiApp("TestSiddhiApp1") # returns True if successfully deleted
+siddhiAppManagementClient.deleteSiddhiApp("TestSiddhiApp1") # returns True if successfully deleted
 ```
