@@ -27,7 +27,7 @@ PySiddhi4 includes a REST Client on WSO2 Data Analytics Server 4.0.0-M6.
 * [Debugging Siddhi Queries](Debugging-Siddhi-Queries-(Siddhi-4.0)) _(only applicable for Siddhi 4.0)_
 
 # Quick Demo
-The following is a demo code on Python wrapper for Siddhi CEP 3.1. For a demo on Siddhi CEP 4.0, refer [this link](Quick-Demo-(Siddhi-4.0)).
+The following is a demo code on PySiddhi3. For a demo on PySiddhi4, refer [this link](Quick-Demo-(PySiddhi4)).
 
 **Step 1** - Define your query using Siddhi.
 ```sql
