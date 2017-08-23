@@ -20,4 +20,4 @@ SiddhiLoader.addExtensionPath("path_of_directory_with_extension_jars/*")
 ```
 For loading most of the extensions, the above mentioned procedure is sufficient. However, for certain rare cases, it is required to manually configure the loaded extension with Siddhi Manager. In such cases, after loading the Siddhi Extension JAR as mentioned before, call `SiddhiManager.setExtension("Extension Name", "Fully Qualified Type Name of Extension-Class")` to configure the loaded extension with Siddhi Manager.
 
-For more details and potential use cases of extensions, refer [Extensions Tests for Siddhi 3.1](../blob/3.x/Tests/PySiddhi3Tests/ExtensionsTest.py) and [Extensions Tests for Siddhi 4.x](../blob/master/Tests/PySiddhi4Tests/ExtensionsTest.py).
+For more details and potential use cases of extensions, refer [Extensions Tests for Siddhi 3.1](../blob/3.x/Tests/PySiddhi3Tests/ExtensionsTest.py) and [Extensions Tests for Siddhi 4.x](../blob/master/Tests/SiddhiCoreTests/PySiddhi4Tests/ExtensionsTest.py).
