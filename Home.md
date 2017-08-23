@@ -10,7 +10,7 @@ The following versions of Siddhi CEP is covered by this Python wrapper.
 
 PySiddhi4 includes a REST Client on WSO2 Data Analytics Server 4.0.0-M6.
 
-*Note: PySiddhi API is initiated by Google Summer of Code 2017 Program.*
+*Note: PySiddhi API is initiated by a project for Google Summer of Code 2017 Program.*
 
 # Content
 * Introduction (this page)
@@ -27,7 +27,7 @@ PySiddhi4 includes a REST Client on WSO2 Data Analytics Server 4.0.0-M6.
 * [Debugging Siddhi Queries](Debugging-Siddhi-Queries-(Siddhi-4.0)) _(only applicable for Siddhi 4.0)_
 
 # Quick Demo
-The following is a demo code on Python wrapper for Siddhi CEP 3.1. For a demo on Siddhi CEP 4.0 (Snapshot-M7), refer [this link](https://github.com/madhawav/SiddhiCEPPythonAPI/wiki/Quick-Demo-(Siddhi-4.0)).
+The following is a demo code on Python wrapper for Siddhi CEP 3.1. For a demo on Siddhi CEP 4.0, refer [this link](Quick-Demo-(Siddhi-4.0)).
 
 **Step 1** - Define your query using Siddhi.
 ```sql
@@ -63,10 +63,10 @@ PySiddhi can be installed as a Python Library from Source Code. No binary releas
 Refer [Installation Guide](Installation-Guide) for installation prerequisites and other details. Using the following PIP command, it is possible to directly install PySiddhi API from online GitHub Repository.
 ## Installing PySiddhi4
 ```
-pip3 install git+https://github.com/madhawav/PySiddhi.git
+pip3 install git+https://github.com/wso2/PySiddhi.git
 ```
 ## Installing PySiddhi3
 ```
-pip3 install git+https://github.com/madhawav/PySiddhi.git@3.x
+pip3 install git+https://github.com/wso2/PySiddhi.git@3.x
 ```
 
