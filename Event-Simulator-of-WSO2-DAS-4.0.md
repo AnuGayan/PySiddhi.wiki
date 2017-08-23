@@ -14,7 +14,7 @@ Following operations are supported by WSO2 DAS 4.0 Event Simulator Client of PyS
 Refer [Documentation of WSO2 DAS 4.0 Event simulator REST API](https://docs.wso2.com/display/DAS400/Simulating+Events) for more details.
 
 # Pre-requisites
-1. Install _DAS Python Client_ by following [Installation Guide](Installation-Guide).
+1. Install _PySiddhi4_ by following [Installation Guide](Installation-Guide).
 2. WSO2 DAS 4.0 must be already installed and running. If not, follow the steps below.
   - Obtain WSO2 DAS 4.0-M6 binary distribution from https://github.com/wso2/product-das/releases/tag/v4.0.0-M6.
   - Extract `wso2das-4.0.0-SNAPSHOT.zip` to a suitable location (say `DAS_HOME`).
@@ -22,10 +22,10 @@ Refer [Documentation of WSO2 DAS 4.0 Event simulator REST API](https://docs.wso2
 
 # Single Simulations
 ```python
-from DAS4PythonAPI.DAS4PythonClient import DAS4PythonClient
-from DAS4PythonAPI.EventSimulator.SingleSimulationConfiguration import SingleSimulationConfiguration
+from PySiddhi4.das.DASClient import DASClient
+from PySiddhi4.das.EventSimulator.SingleSimulationConfiguration import SingleSimulationConfiguration
 
-dasPythonClient = DAS4PythonClient('http://localhost:9090') # host URL of DAS
+dasPythonClient = DASClient('http://localhost:9090') # host URL of DAS
 eventSimulatorClient = dasPythonClient.getEventSimulatorClient()
 
 singleSimulationConfiguration = SingleSimulationConfiguration("TestSiddhiApp","FooStream",[None, 9, 45])
@@ -36,12 +36,12 @@ if eventSimulatorClient.simulateSingleEvent(singleSimulationConfiguration):
 
 # Saving a Simulation Configuration (Feed Simulation Configuration)
 ```python
-from DAS4PythonAPI.DAS4PythonClient import DAS4PythonClient
-from DAS4PythonAPI.EventSimulator.AttributeConfiguration import AttributeConfiguration
-from DAS4PythonAPI.EventSimulator.FeedSimulationConfiguration import FeedSimulationConfiguration
-from DAS4PythonAPI.EventSimulator.SimulationSource import SimulationSource
+from PySiddhi4.das.DASClient import DASClient
+from PySiddhi4.das.EventSimulator.AttributeConfiguration import AttributeConfiguration
+from PySiddhi4.das.EventSimulator.FeedSimulationConfiguration import FeedSimulationConfiguration
+from PySiddhi4.das.EventSimulator.SimulationSource import SimulationSource
 
-dasPythonClient = DAS4PythonClient('http://localhost:9090') # host URL of DAS
+dasPythonClient = DASClient('http://localhost:9090') # host URL of DAS
 eventSimulatorClient = dasPythonClient.getEventSimulatorClient()
 
 svr = FeedSimulationConfiguration("simulationPrimitive")
@@ -62,4 +62,4 @@ if eventSimulatorClient.saveSimulationFeedConfiguration(svr):
     print("Successfully Saved Simulation Feed Configuration")
 ```
 
-For more examples on Event Simulator, refer [EventSimulatorTests](../tree/master/Tests/EventSimulatorTests.py).
+For more examples on Event Simulator, refer [EventSimulatorTests](../tree/master/Tests/DAS4Tests/EventSimulatorTests.py).
