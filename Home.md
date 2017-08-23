@@ -21,10 +21,10 @@ PySiddhi4 includes a REST Client on WSO2 Data Analytics Server 4.0.0-M6.
   - [For WSO2 DAS 4.0](Quick-Demo-(DAS-4.0))
 * [Using Siddhi from Python](Using-Siddhi-from-Python)
 * [Using Siddhi Extensions](Using-Siddhi-Extensions)
-* WSO2 Data Analytics Server 4.0 REST Client
+* WSO2 Data Analytics Server 4.0 REST Client _(only applicable for PySiddhi4)_
   - [Siddhi App Management using Python Client](Siddhi-App-Management-WSO2-DAS-4.0)
   - [Using Event Simulator](Event-Simulator-WSO2-DAS-4.0)
-* [Debugging Siddhi Queries](Debugging-Siddhi-Queries-(Siddhi-4.0)) _(only applicable for Siddhi 4.0)_
+* [Debugging Siddhi Queries](Debugging-Siddhi-Queries-(Siddhi-4.0)) _(only applicable for PySiddhi4)_
 
 # Quick Demo
 The following is a demo code on PySiddhi3. For a demo on PySiddhi4, refer [this link](Quick-Demo-(PySiddhi4)).
