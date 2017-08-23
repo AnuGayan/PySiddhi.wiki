@@ -63,10 +63,10 @@ PySiddhi can be installed as a Python Library from Source Code. No binary releas
 Refer [Installation Guide](Installation-Guide) for installation prerequisites and other details. Using the following PIP command, it is possible to directly install PySiddhi API from online GitHub Repository.
 ## Installing PySiddhi4
 ```
-pip3 install git+https://github.com/wso2/PySiddhi.git
+pip install git+https://github.com/wso2/PySiddhi.git
 ```
 ## Installing PySiddhi3
 ```
-pip3 install git+https://github.com/wso2/PySiddhi.git@3.x
+pip install git+https://github.com/wso2/PySiddhi.git@3.x
 ```
 
