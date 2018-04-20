@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Welcome to **PySiddhi** wiki.
 
 Siddhi is a *Query Language* and a *Library* developed by WSO2 Inc. for **Real-time Complex Events Processing**. Siddhi CEP Library is currently used in *WSO2 Data Analytics Server*, an Enterprise Grade Open Source Data Analytics Solution.
@@ -70,3 +71,6 @@ pip install git+https://github.com/wso2/PySiddhi.git
 pip install git+https://github.com/wso2/PySiddhi.git@3.x
 ```
 
+=======
+Welcome to the PySiddhi wiki!
+>>>>>>> 3fdf303474dba301faa9a87fa4e2f1ffdfe33536
